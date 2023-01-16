@@ -1,9 +1,9 @@
 
 Example1:
 
-input: preferences = [[1, 2, 0], [2, 1, 0], [1, 2, 0]]
-trading_circles_algorithm(preferences)
-output: ['citizen1 -> home2, citizen2 -> home1', 'citizen0 -> home0']
+input: preferences = [[[[1, 2, 0], [2, 1, 0], [1, 2, 0]]]] </br>
+trading_circles_algorithm(preferences) </br>
+output: ['citizen1 -> home2, citizen2 -> home1', 'citizen0 -> home0'] </br>
 
 See it in an axis system:
 
@@ -11,9 +11,9 @@ See it in an axis system:
 
 Example2:
 
-input: preferences = [[1, 2, 0], [2, 1, 0], [1, 2, 0]]
-trading_circles_algorithm(preferences)
-output: ['citizen1 -> home2, citizen2 -> home1', 'citizen0 -> home0']
+input: preferences = [[[[1, 2, 0], [2, 1, 0], [1, 2, 0]]]] </br>
+trading_circles_algorithm(preferences) </br>
+output: ['citizen1 -> home2, citizen2 -> home1', 'citizen0 -> home0'] </br>
 
 See it in an axis system:
 
